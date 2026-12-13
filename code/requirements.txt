@@ -1,0 +1,7 @@
+pandas
+numpy
+Pillow
+scipy
+python-dotenv
+google-genai
+openai
